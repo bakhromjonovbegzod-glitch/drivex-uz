@@ -45,7 +45,7 @@ export const CarDetailsModal: React.FC<CarDetailsModalProps> = ({
             <span className="w-2.5 h-2.5 rounded-full bg-cyan-400 animate-ping" />
             <div>
               <span className="text-[10px] font-mono uppercase text-blue-400 tracking-widest block">
-                {car.badge || 'EXCLUSIVE EDITION'}
+                {car.badge || 'MAXSUS SERIYA'}
               </span>
               <h2 className="text-xl sm:text-2xl font-black text-white uppercase tracking-tight">{car.name}</h2>
             </div>
@@ -149,7 +149,7 @@ export const CarDetailsModal: React.FC<CarDetailsModalProps> = ({
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             <div className="glass-panel p-4 rounded-xl border border-blue-500/20 text-center">
               <div className="text-[10px] font-mono uppercase text-slate-400">Dvigatel Quvvati</div>
-              <div className="text-2xl font-black text-white mt-1">{car.horsepower} HP</div>
+              <div className="text-2xl font-black text-white mt-1">{car.horsepower} o.k.</div>
               <div className="text-[10px] text-blue-400 font-mono">Yuqori dinamika</div>
             </div>
 

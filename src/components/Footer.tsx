@@ -86,7 +86,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               </li>
               <li>
                 <button onClick={() => onNavigate('showroom')} className="hover:text-blue-400 transition-colors">
-                  3D Interaktiv Shourum
+                  Kinematik ko'rgazma
                 </button>
               </li>
               <li>
@@ -102,35 +102,34 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             </ul>
           </div>
 
-          {/* Categories */}
+          {/* Modellar */}
           <div>
             <h4 className="text-xs font-mono uppercase tracking-wider text-white font-bold mb-4">Modellar</h4>
             <ul className="space-y-2 text-xs">
-              <li><span className="hover:text-blue-400 cursor-pointer">BMW M5 & M4 Competition</span></li>
-              <li><span className="hover:text-blue-400 cursor-pointer">Mercedes-Benz AMG GT</span></li>
-              <li><span className="hover:text-blue-400 cursor-pointer">Porsche 911 Turbo S</span></li>
-              <li><span className="hover:text-blue-400 cursor-pointer">Lamborghini Huracán & Urus</span></li>
-              <li><span className="hover:text-blue-400 cursor-pointer">Audi RS7 Sportback</span></li>
+              <li><button type="button" onClick={() => onNavigate('cars')} className="hover:text-blue-400 transition-colors">BMW M5 & M4 Competition</button></li>
+              <li><button type="button" onClick={() => onNavigate('cars')} className="hover:text-blue-400 transition-colors">Mercedes-Benz AMG GT</button></li>
+              <li><button type="button" onClick={() => onNavigate('cars')} className="hover:text-blue-400 transition-colors">Porsche 911 Turbo S</button></li>
+              <li><button type="button" onClick={() => onNavigate('cars')} className="hover:text-blue-400 transition-colors">Lamborghini Huracán & Urus</button></li>
+              <li><button type="button" onClick={() => onNavigate('cars')} className="hover:text-blue-400 transition-colors">Audi RS7 Sportback</button></li>
             </ul>
           </div>
 
-          {/* Legal & Service */}
+          {/* Mijozlarga Xizmat */}
           <div>
-            <h4 className="text-xs font-mono uppercase tracking-wider text-white font-bold mb-4">Mijozlarga Xizmat</h4>
+            <h4 className="text-xs font-mono uppercase tracking-wider text-white font-bold mb-4">Mijozlarga xizmat</h4>
             <ul className="space-y-2 text-xs">
-              <li><span className="hover:text-blue-400 cursor-pointer">VIP Test-drayv buyurtmasi</span></li>
-              <li><span className="hover:text-blue-400 cursor-pointer">Individual buyurtma va import</span></li>
-              <li><span className="hover:text-blue-400 cursor-pointer">Kafolat va Servis ta'minoti</span></li>
-              <li><span className="hover:text-blue-400 cursor-pointer">Kredit va Lizing dasturlari</span></li>
-              <li><span className="hover:text-blue-400 cursor-pointer">Maxfiylik siyosati</span></li>
+              <li><button type="button" onClick={() => onNavigate('contact')} className="hover:text-blue-400 transition-colors">VIP Test-drayv buyurtmasi</button></li>
+              <li><button type="button" onClick={() => onNavigate('contact')} className="hover:text-blue-400 transition-colors">Individual buyurtma va import</button></li>
+              <li><button type="button" onClick={() => onNavigate('about')} className="hover:text-blue-400 transition-colors">Kafolat va servis ta'minoti</button></li>
+              <li><button type="button" onClick={() => onNavigate('contact')} className="hover:text-blue-400 transition-colors">Kredit va lizing dasturlari</button></li>
             </ul>
           </div>
         </div>
 
-        {/* Bottom Bar */}
+        {/* Pastki qism */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
           <div className="flex items-center gap-2">
-            <span>© 2026 DRIVE X AUTOMOTIVE GROUP. Barcha huquqlar himoyalangan.</span>
+            <span>© 2026 DRIVE X AVTOMOBIL GURUHI. Barcha huquqlar himoyalangan.</span>
           </div>
 
           <button

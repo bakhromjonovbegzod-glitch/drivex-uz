@@ -79,7 +79,7 @@ export const ComparisonSection: React.FC<ComparisonSectionProps> = ({
                   </div>
 
                   <div>
-                    <div className="text-[11px] font-mono uppercase text-blue-400 font-semibold">{car.category}</div>
+                    <div className="text-[11px] font-mono uppercase text-blue-400 font-semibold">{car.categoryLabel}</div>
                     <h4 className="text-lg font-bold text-white mt-0.5">{car.name}</h4>
                     <div className="text-lg font-extrabold text-blue-400 mt-1">{car.formattedPrice}</div>
                   </div>
@@ -145,7 +145,7 @@ export const ComparisonSection: React.FC<ComparisonSectionProps> = ({
                       <img src={car.image} alt={car.name} className="w-16 h-12 object-cover rounded-lg" />
                       <div>
                         <div className="text-xs font-bold text-white">{car.name}</div>
-                        <div className="text-[11px] text-blue-400 font-mono">{car.formattedPrice} • {car.horsepower} HP</div>
+                        <div className="text-[11px] text-blue-400 font-mono">{car.formattedPrice} • {car.horsepower} o.k.</div>
                       </div>
                     </div>
                   );
@@ -189,7 +189,7 @@ export const ComparisonSection: React.FC<ComparisonSectionProps> = ({
                 <tr>
                   <td className="p-4 sm:p-5 font-mono text-xs text-slate-400 flex items-center gap-2">
                     <Gauge className="w-4 h-4 text-blue-400" />
-                    Dvigatel Quvvati (HP)
+                    Dvigatel Quvvati (o.k.)
                   </td>
                   {comparedCars.map((car) => {
                     const isBest = car.horsepower === maxHp && comparedCars.length > 1;
@@ -197,7 +197,7 @@ export const ComparisonSection: React.FC<ComparisonSectionProps> = ({
                       <td key={car.id} className="p-4 sm:p-5">
                         <div className="flex items-center gap-2">
                           <span className={`font-bold ${isBest ? 'text-blue-400 text-lg' : 'text-white'}`}>
-                            {car.horsepower} HP
+                            {car.horsepower} o.k.
                           </span>
                           {isBest && (
                             <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-blue-500/20 text-cyan-300 border border-blue-500/40">

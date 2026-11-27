@@ -200,10 +200,10 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                         onChange={(e) => setFormData({ ...formData, serviceType: e.target.value })}
                         className="w-full px-4 py-3 rounded-xl bg-[#0a1020] border border-white/10 focus:border-blue-500 text-white text-sm outline-none transition-all"
                       >
-                        <option value="test-drive" className="bg-[#0a1020]">Shaxsiy Test-Drayv</option>
+                        <option value="test-drive" className="bg-[#0a1020]">Shaxsiy test-drayv</option>
                         <option value="buy" className="bg-[#0a1020]">Xarid / Buyurtma qilish</option>
-                        <option value="trade-in" className="bg-[#0a1020]">Trade-In / Almashtirish</option>
-                        <option value="custom" className="bg-[#0a1020]">Individual Tuning / Rang tanlash</option>
+                        <option value="trade-in" className="bg-[#0a1020]">Almashtirish (Trade-In)</option>
+                        <option value="custom" className="bg-[#0a1020]">Individual tyuning / Rang tanlash</option>
                       </select>
                     </div>
                   </div>
