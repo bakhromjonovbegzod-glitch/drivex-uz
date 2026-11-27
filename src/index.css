@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-dark: #05070B;
+    --bg-navy: #0A1020;
+    --accent-blue: #1677FF;
+    --neon-blue: #00d2ff;
+  }
+
+  body {
+    background-color: #05070B;
+    color: #F1F5F9;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+  }
+
+  /* Custom dark scrollbar */
+  ::-webkit-scrollbar {
+    width: 7px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #05070B;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1677FF33;
+    border-radius: 9999px;
+    border: 1px solid #1677FF66;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #1677FF88;
+  }
+}
+
+/* Glassmorphism & Neon Glow Utilities */
+.glass-panel {
+  background: rgba(10, 16, 32, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(22, 119, 255, 0.18);
+}
+
+.glass-panel-hover {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.glass-panel-hover:hover {
+  background: rgba(13, 22, 45, 0.85);
+  border-color: rgba(22, 119, 255, 0.5);
+  box-shadow: 0 0 35px -5px rgba(22, 119, 255, 0.25);
+  transform: translateY(-4px);
+}
+
+.neon-border {
+  border: 1px solid rgba(22, 119, 255, 0.35);
+  box-shadow: 0 0 15px rgba(22, 119, 255, 0.15), inset 0 0 15px rgba(22, 119, 255, 0.05);
+}
+
+.neon-glow-text {
+  text-shadow: 0 0 20px rgba(22, 119, 255, 0.6);
+}
+
+.neon-blue-btn {
+  background: linear-gradient(135deg, #1677FF 0%, #0052cc 100%);
+  box-shadow: 0 4px 20px rgba(22, 119, 255, 0.4);
+  transition: all 0.3s ease;
+}
+.neon-blue-btn:hover {
+  box-shadow: 0 0 30px rgba(0, 210, 255, 0.7);
+  transform: translateY(-2px);
+}
+
+.grid-bg {
+  background-image: 
+    linear-gradient(to right, rgba(22, 119, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22, 119, 255, 0.05) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
